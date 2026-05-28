@@ -12,6 +12,7 @@
 
 - [libref](#libref)
 - [dir](#dir)
+- [exclude](#exclude)
 - [format](#format)
 
 ### 参数说明
@@ -45,6 +46,24 @@ dir = %str(~\分析数据\XPT)
 > [!NOTE]
 >
 > 如果 `dir` 指定的目录不存在，则该目录将自动创建。
+
+---
+
+#### exclude
+
+**Syntax** : _dataset_ <, _dataset_ <, ...>>
+
+指定需要排除的 `.sas7bdat` 文件，如果有多个文件，则用空格或逗号分隔。
+
+**Default** : `#null`
+
+**Usage** :
+
+```sas
+exclude = %str(ae)
+exclude = %str(ae cm)
+exclude = %str(ae, cm, pd)
+```
 
 ---
 
