@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_ads_compare_dir",
+  "source_file": "src/utf8/ads_compare_dir.sas",
+  "source_blob_sha": "8d3b39b8df53468ebaf1e47830afb2f680667b1d",
+  "source_commit": "ef5bcbb93f126d3cb0862e82a74275fe4d4dc825",
+  "tier": "real_data",
+  "notes": "Adapts the %ads_compare_dir comparison engine: two LIBNAMEs over sample analysis-dataset directories (base/, compare/), dictionary.members/dictionary.tables member enumeration, PROC COMPARE per common member, and the macro's exact &SYSINFO bitmask -> Chinese-phrase decode table (sysinfo_p0..p15) assembled with catq('DT',...). Sample data: ADSL identical in both libs, ADAE has a differing AETERM value, ADVS exists only in base. The decode logic and result columns/labels (基准数据集/比较数据集/结果) are lifted verbatim from the macro; only the libname directory inputs are mocked."
+}

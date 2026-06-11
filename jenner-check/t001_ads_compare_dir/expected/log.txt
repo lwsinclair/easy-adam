@@ -1,0 +1,77 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library TMP_B assigned path=base.
+NOTE: Library TMP_C assigned path=compare.
+NOTE: DATA tmp_b.adsl
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote tmp_b.adsl (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp_c.adsl
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote tmp_c.adsl (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp_b.adae
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote tmp_b.adae (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp_c.adae
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote tmp_c.adae (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp_b.advs
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote tmp_b.advs (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table tmp_member_base created.
+NOTE: Table tmp_member_compare created.
+NOTE: Table tmp_map created.
+NOTE: Macro variable MEMNAME_LIST = ADAE,ADSL
+NOTE: PROC SQL statement used.
+NOTE: PROC COMPARE base=tmp_b.ADAE compare=tmp_c.ADAE
+
+NOTE: PROC COMPARE base=tmp_b.ADSL compare=tmp_c.ADSL
+
+NOTE: DATA tmp_result
+
+
+NOTE: Wrote tmp_result (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table diff_ads created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=diff_ads
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables
+

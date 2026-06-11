@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-11T18:01:01Z",
+  "_captured_run_id": "r_019eb7d7c17b7801aba3fa9327455288",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable MEMNAME_LIST = ADAE,ADSL",
+    "NOTE: PROC COMPARE base=tmp_b.ADAE compare=tmp_c.ADAE",
+    "NOTE: Table diff_ads created.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
